@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wedding Invitation — March 18, 2028</title>
+  <meta name="description" content="Join us for our wedding on March 18, 2028.">
+  <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;600&family=Great+Vibes&display=swap)" rel="stylesheet">
+  <style>
+    :root{
+      --sunset-1:#ff7e5f; /* tequila sunrise coral */
+      --sunset-2:#feb47b; /* peach */
+      --sunset-3:#ffd59e; /* light mango */
+      --teal:#2b6f6d;     /* agave teal */
+      --charcoal:#2b2b2b;
+      --sand:#fff5ea;
+      --white:#ffffff;
+      --glass:rgba(255,255,255,.65);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;color:var(--charcoal);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,var(--sunset-1),var(--sunset-2) 45%,var(--sunset-3) 85%);}
+    a{color:var(--teal);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    /* Layout */
+    .hero{
+      min-height:100vh;
+      display:flex;align-items:center;justify-content:center;text-align:center;
+      position:relative;overflow:hidden;padding:24px;
+    }
+    /* stylized sun + glass card */
+    .sun{
+      position:absolute;inset:auto -10% -25% -10%;height:60vh;pointer-events:none;
+      background:radial-gradient(circle at 50% -20%, #fff7d6 0%, rgba(255,247,214,0.85) 25%, rgba(255,247,214,0.35) 50%, rgba(255,247,214,0) 70%);
+      mix-blend-mode:screen;filter:blur(6px);
+    }
+    .card{
+      width:min(900px,92vw);
+      backdrop-filter: blur(8px);
+      background:var(--glass);
+      border:1px solid rgba(255,255,255,.6);
+      border-radius:20px;
+      box-shadow:0 20px 50px rgba(0,0,0,.15);
+      padding:36px 28px 28px;
+    }
+    .crest{
+      width:88px;height:88px;margin:0 auto 12px auto;border-radius:50%;
+      background:conic-gradient(from 210deg at 50% 50%, var(--sunset-1), var(--sunset-2), var(--sunset-3));
+      display:grid;place-items:center;border:2px solid rgba(255,255,255,.7);
+      color:var(--white);font-family:"Cinzel",serif;font-weight:700;letter-spacing:1px;
+    }
+    h1{
+      margin:6px 0 8px;
+      font-family:"Great Vibes", cursive;
+      font-size: clamp(40px, 8vw, 84px);
+      color:var(--white);
+      text-shadow:0 2px 12px rgba(0,0,0,.25);
+    }
+    .names{
+      font-family:"Cinzel",serif;
+      font-weight:700;
+      color:#1e3a3a;
+      letter-spacing:.08em;
+      font-size: clamp(16px, 2.4vw, 20px);
+    }
+    .amp{color:var(--teal); opacity:.9; padding:0 .35em}
+    .tag{
+      margin:10px auto 18px; color:#234; opacity:.9;
+      font-weight:600; letter-spacing:.12em; text-transform:uppercase;
+      font-size:12px;
+    }
+    .divider{
+      width:110px;height:1px;background:linear-gradient(90deg,transparent,rgba(34,72,72,.6),transparent);
+      margin:18px auto;
+    }
+    .details{
+      display:grid;gap:14px;justify-items:center;margin:12px 0 8px;
+      color:#1d3f3e;
+    }
+    .date{
+      font-family:"Cinzel",serif;font-weight:700;color:var(--teal);
+      letter-spacing:.08em;
+    }
+    .pill{
+      display:inline-block;padding:10px 16px;border-radius:999px;background:rgba(43,111,109,.10);
+      border:1px solid rgba(43,111,109,.25); font-weight:600; color:#184240;
+    }
+    .cta{
+      margin-top:18px; display:flex; gap:12px; flex-wrap:wrap; justify-content:center;
+    }
+    .btn{
+      appearance:none;border:0;border-radius:999px;padding:12px 18px;font-weight:700;letter-spacing:.02em;cursor:pointer;
+      transition:.2s transform ease,.2s box-shadow ease,.2s background-color ease;
+    }
+    .btn.primary{
+      background:linear-gradient(135deg,var(--sunset-2),var(--sunset-1));
+      color:var(--white);
+      box-shadow:0 8px 18px rgba(0,0,0,.18);
+    }
+    .btn.primary:hover{transform:translateY(-1px)}
+    .btn.ghost{
+      background:transparent;color:var(--teal);border:1px solid rgba(43,111,109,.4);backdrop-filter: blur(4px)
+    }
+
+    /* Sections */
+    section{
+      background:rgba(255,255,255,.65);
+      backdrop-filter: blur(6px);
+      border-top:1px solid rgba(255,255,255,.7);
+      padding:50px 20px;
+    }
+    .wrap{max-width:900px;margin:0 auto}
+    h2{
+      font-family:"Cinzel",serif;color:#143c3a;margin:0 0 12px;font-size:28px;
+      display:flex;align-items:center;gap:10px;
+    }
+    h2 .dot{width:6px;height:6px;border-radius:50%;background:var(--sunset-1)}
+    p{line-height:1.7;margin:0 0 12px}
+    .two{
+      display:grid;grid-template-columns:1fr;gap:16px;
+    }
+    @media (min-width: 780px){
+      .two{grid-template-columns:1fr 1fr;}
+    }
+
+    /* Timeline */
+    .timeline{display:grid;gap:14px}
+    .event{
+      background:rgba(255,255,255,.7);border:1px solid rgba(0,0,0,.06);
+      border-radius:14px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start;
+    }
+    .badge{
+      width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-weight:700;
+      color:#0f3432;background:linear-gradient(135deg,var(--sunset-3),var(--sunset-2));
+      box-shadow:0 4px 10px rgba(0,0,0,.08);
+      flex-shrink:0;
+    }
+    .event h3{margin:2px 0 4px;font-size:18px}
+    .event .meta{color:#234;opacity:.9;font-size:14px}
+
+    /* Gallery placeholder */
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+    .ph{
+      aspect-ratio:1/1;border-radius:12px;background:
+        linear-gradient(135deg, rgba(43,111,109,.15), rgba(255,255,255,.8)),
+        url('data:image/svg+xml;utf8,<svg xmlns="[w3.org](http://www.w3.org/2000/svg)" width="400" height="400"><defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="%23ff7e5f"/><stop offset="1" stop-color="%23feb47b"/></linearGradient></defs><rect width="100%" height="100%" fill="url(%23g)"/><g fill="%23ffffff" fill-opacity="0.35"><circle cx="60" cy="80" r="6"/><circle cx="340" cy="120" r="8"/><circle cx="200" cy="300" r="5"/></g></svg>') center/cover no-repeat;
+      box-shadow:inset 0 0 0 2px rgba(255,255,255,.6), 0 8px 18px rgba(0,0,0,.08);
+    }
+
+    /* RSVP */
+    form{display:grid;gap:10px}
+    input,select,textarea{
+      width:100%;padding:12px 12px;border-radius:10px;border:1px solid rgba(0,0,0,.12);font:inherit;background:#fff
+    }
+    .notice{font-size:13px;color:#234;opacity:.9}
+
+    /* Footer */
+    footer{
+      padding:28px 16px;text-align:center;color:#0c2f2e;
+      background:linear-gradient(180deg, rgba(255,255,255,.65), rgba(255,255,255,.85));
+      border-top:1px solid rgba(255,255,255,.8)
+    }
+
+    /* Decorative agave corners */
+    .agave{
+      position:absolute;bottom:-8px;left:-6px;width:120px;height:120px;opacity:.45;transform:rotate(-8deg);
+      background: radial-gradient(ellipse at 30% 90%, rgba(43,111,109,.5), transparent 55%),
+                  radial-gradient(ellipse at 60% 90%, rgba(43,111,109,.45), transparent 55%),
+                  radial-gradient(ellipse at 90% 90%, rgba(43,111,109,.4), transparent 55%);
+      filter: blur(1px);
+    }
+    .agave.r{left:auto;right:-6px;transform:scaleX(-1) rotate(-8deg)}
+  </style>
+</head>
+<body>
+  <header class="hero" id="home" aria-label="Hero">
+    <div class="sun" aria-hidden="true"></div>
+    <div class="agave" aria-hidden="true"></div>
+    <div class="agave r" aria-hidden="true"></div>
+
+    <div class="card" role="region" aria-label="Invitation">
+      <div class="crest">M•T</div>
+      <div class="tag">You are warmly invited to the wedding of</div>
+      <h1>Maria <span class="amp">&</span> Tomas</h1>
+      <div class="names">Celebrating love under a tequila sunset</div>
+      <div class="divider"></div>
+      <div class="details">
+        <div class="pill date">Sunday, March 18, 2028</div>
+        <div class="pill">Ceremony at 4:30 PM • Reception to follow</div>
+        <div class="pill">Tagaytay, Philippines</div>
+      </div>
+      <div class="cta">
+        <a class="btn primary" href="#rsvp">RSVP</a>
+        <a class="btn ghost" href="#details">Event details</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="details">
+    <div class="wrap">
+      <h2><span class="dot"></span>Details</h2>
+      <div class="two">
+        <div>
+          <p>Join us for a golden-hour ceremony and a lively reception inspired by the colors of a tequila sunset—warm corals, peaches, and soft mango light, with a hint of agave teal.</p>
+          <p><strong>Attire:</strong> Garden formal. Comfortable shoes encouraged.</p>
+          <p><strong>Colors:</strong> Sunset tones, teal accents welcome.</p>
+          <p><strong>Registry:</strong> Your presence is our greatest gift. If you wish, a wishing well will be available.</p>
+        </div>
+        <div>
+          <div class="timeline">
+            <div class="event">
+              <div class="badge">3:30</div>
+              <div><h3>Guest Arrival</h3><div class="meta">Welcome drinks — signature Tequila Sunrise mocktails and cocktails.</div></div>
+            </div>
+            <div class="event">
+              <div class="badge">4:30</div>
+              <div><h3>Ceremony</h3><div class="meta">Outdoor vows at the viewpoint.</div></div>
+            </div>
+            <div class="event">
+              <div class="badge">5:15</div>
+              <div><h3>Sunset Photos</h3><div class="meta">Golden light portraits with family and friends.</div></div>
+            </div>
+            <div class="event">
+              <div class="badge">6:00</div>
+              <div><h3>Reception</h3><div class="meta">Dinner, toasts, and dancing beneath the stars.</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h2 style="margin-top:26px;"><span class="dot"></span>Location</h2>
+      <p><strong>Venue:</strong> The Ridge Pavilion, Tagaytay</p>
+      <p><strong>Maps link:</strong> <a href="#" id="maps-link">Open Google Maps</a></p>
+      <p class="notice">Tip: Book transport early—weekend traffic to Tagaytay can be busy.</p>
+
+      <h2 style="margin-top:26px;"><span class="dot"></span>Gallery vibe</h2>
+      <div class="gallery">
+        <div class="ph" aria-label="Sunset palette placeholder"></div>
+        <div class="ph" aria-label="Agave accent placeholder"></div>
+        <div class="ph" aria-label="Golden hour placeholder"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rsvp" aria-label="RSVP">
+    <div class="wrap">
+      <h2><span class="dot"></span>RSVP</h2>
+      <p>Please RSVP by February 10, 2028.</p>
+      <form id="rsvp-form">
+        <input type="text" name="name" placeholder="Full name" required />
+        <input type="email" name="email" placeholder="Email address" required />
+        <select name="attendance" required>
+          <option value="">Will you attend?</option>
+          <option value="yes">Joyfully accepts</option>
+          <option value="no">Regretfully declines</option>
+        </select>
+        <input type="number" min="1" max="10" name="guests" placeholder="Number of guests (including you)" />
+        <textarea name="notes" rows="3" placeholder="Dietary requirements or message"></textarea>
+        <button class="btn primary" type="submit">Send RSVP</button>
+        <div class="notice" id="rsvp-status" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    Made with love for March 18, 2028 • Maria & Tomas
+  </footer>
+
+  <script>
+    // Auto-generate a Google Maps link for the venue (replace with your exact address)
+    const venueAddress = "The Ridge Pavilion, Tagaytay, Philippines";
+    const maps = new URL("[google.com](https://www.google.com/maps/search/)");
+    maps.searchParams.set("q", venueAddress);
+    document.getElementById("maps-link").href = maps.toString();
+
+    // RSVP handling: local-only demo. Replace with your backend webhook if desired.
+    const form = document.getElementById("rsvp-form");
+    const statusEl = document.getElementById("rsvp-status");
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(form).entries());
+
+      // Simple validation
+      if(!data.name || !data.email || !data.attendance){
+        statusEl.textContent = "Please complete the required fields.";
+        return;
+      }
+
+      // Demo: store locally so you can test. Replace with a fetch() to your endpoint.
+      const existing = JSON.parse(localStorage.getItem("rsvps")||"[]");
+      existing.push({...data, ts: new Date().toISOString()});
+      localStorage.setItem("rsvps", JSON.stringify(existing));
+      statusEl.textContent = "Thank you! Your RSVP has been recorded.";
+
+      form.reset();
+    });
+  </script>
+</body>
+</html>
